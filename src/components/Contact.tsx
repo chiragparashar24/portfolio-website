@@ -55,19 +55,15 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="py-24 px-4 relative">
-      <div className="absolute inset-0 -z-10">
-        <div className="absolute bottom-0 left-20 w-96 h-96 bg-accent/5 rounded-full filter blur-3xl opacity-20" />
-      </div>
-
-      <div className="max-w-6xl mx-auto">
-        <h2 className="text-4xl md:text-5xl font-black text-slate-900 dark:text-white mb-6 text-center">
-          Get In Touch
-        </h2>
-
-        <p className="text-slate-500 dark:text-white/70 text-lg md:text-xl max-w-2xl mx-auto mb-12 text-center">
-          Whether you have a project idea, a collaboration opportunity, or just want to chat about tech, I'm always eager to connect and explore possibilities.
-        </p>
+    <section id="contact" className="border-t border-white/[0.06] px-6 py-28">
+      <div className="mx-auto max-w-7xl">
+        <div className="mb-14 max-w-2xl">
+          <p className="mb-3 text-xs font-bold uppercase tracking-[0.24em] text-sky-300">Let's connect</p>
+          <h2 className="text-4xl font-black tracking-tight sm:text-5xl">Have an idea worth building?</h2>
+          <p className="mt-5 text-lg leading-8 text-slate-400">
+            Whether you have a project, a collaboration, or a role in mind, I'd be glad to hear about it.
+          </p>
+        </div>
 
         {/* Contact Form & Social Links Side by Side */}
         <div className="mb-16 grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -81,7 +77,7 @@ export default function Contact() {
                   placeholder="Your Name"
                   value={formData.name}
                   onChange={handleChange}
-                  className="w-full px-6 py-4 rounded-xl bg-white border border-slate-100 focus:border-accent text-slate-900 placeholder-slate-400 font-medium transition-all outline-none dark:bg-white/[0.06] dark:border-white/10 dark:text-white dark:placeholder-white/40"
+                  className="w-full rounded-lg border border-white/[0.08] bg-[#0d1322] px-5 py-4 text-white placeholder-slate-500 outline-none transition-all focus:border-sky-300/50"
                 />
               </div>
 
@@ -92,7 +88,7 @@ export default function Contact() {
                   placeholder="Your Email"
                   value={formData.email}
                   onChange={handleChange}
-                  className="px-6 py-4 rounded-xl bg-white border border-slate-100 focus:border-accent text-slate-900 placeholder-slate-400 font-medium transition-all outline-none dark:bg-white/[0.06] dark:border-white/10 dark:text-white dark:placeholder-white/40"
+                  className="rounded-lg border border-white/[0.08] bg-[#0d1322] px-5 py-4 text-white placeholder-slate-500 outline-none transition-all focus:border-sky-300/50"
                 />
                 <input
                   type="tel"
@@ -100,7 +96,7 @@ export default function Contact() {
                   placeholder="Phone (Optional)"
                   value={formData.phone}
                   onChange={handleChange}
-                  className="px-6 py-4 rounded-xl bg-white border border-slate-100 focus:border-accent text-slate-900 placeholder-slate-400 font-medium transition-all outline-none dark:bg-white/[0.06] dark:border-white/10 dark:text-white dark:placeholder-white/40"
+                  className="rounded-lg border border-white/[0.08] bg-[#0d1322] px-5 py-4 text-white placeholder-slate-500 outline-none transition-all focus:border-sky-300/50"
                 />
               </div>
 
@@ -111,14 +107,14 @@ export default function Contact() {
                   value={formData.message}
                   onChange={handleChange}
                   rows={5}
-                  className="w-full px-6 py-4 rounded-xl bg-white border border-slate-100 focus:border-accent text-slate-900 placeholder-slate-400 font-medium transition-all outline-none resize-none dark:bg-white/[0.06] dark:border-white/10 dark:text-white dark:placeholder-white/40"
+                  className="w-full resize-none rounded-lg border border-white/[0.08] bg-[#0d1322] px-5 py-4 text-white placeholder-slate-500 outline-none transition-all focus:border-sky-300/50"
                 />
               </div>
 
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full px-8 py-4 bg-gradient-to-r from-accent to-orange-500 text-white font-bold rounded-xl shadow-lg hover:shadow-2xl hover:shadow-accent/50 hover:scale-105 transition-all transform disabled:opacity-50 disabled:cursor-not-allowed"
+                className="w-full rounded-lg bg-sky-300 px-8 py-4 font-bold text-[#09111f] transition-all hover:bg-white disabled:cursor-not-allowed disabled:opacity-50"
               >
                 {loading ? 'Sending...' : 'Send Message'}
               </button>
@@ -145,7 +141,7 @@ export default function Contact() {
                 href={link.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-6 py-4 bg-white hover:bg-accent/5 text-slate-700 font-bold rounded-xl border border-slate-100 shadow-sm hover:border-accent/30 hover:scale-105 transition-all transform text-center dark:bg-white/[0.06] dark:text-white dark:border-white/10"
+                className="rounded-lg border border-white/[0.08] bg-[#0d1322] px-5 py-4 text-center font-bold text-slate-300 transition-all hover:-translate-y-1 hover:border-sky-300/30 hover:text-sky-200"
               >
                 {link.icon} <br /> {link.name}
               </a>

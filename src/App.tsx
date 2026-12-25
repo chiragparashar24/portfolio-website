@@ -7,10 +7,10 @@ import Skills from './components/Skills'
 import Contact from './components/Contact'
 
 export default function App() {
-  const [isDark, setIsDark] = useState(false)
+  const [isDark, setIsDark] = useState(true)
 
   useEffect(() => {
-    const theme = localStorage.getItem('theme') || 'light'
+    const theme = localStorage.getItem('theme') || 'dark'
     setIsDark(theme === 'dark')
     applyTheme(theme === 'dark')
   }, [])
@@ -32,7 +32,7 @@ export default function App() {
 
   return (
     <div className={isDark ? 'dark' : ''}>
-      <div className="min-h-screen bg-[#f7f8fa] text-slate-900 transition-colors duration-300 dark:bg-[#111827] dark:text-white">
+      <div className="min-h-screen overflow-hidden bg-[#090d18] text-white transition-colors duration-300 dark:bg-[#090d18] dark:text-white">
         <Navbar onThemeToggle={handleThemeToggle} isDark={isDark} />
         <main className="pt-16">
           <Hero />
@@ -42,11 +42,7 @@ export default function App() {
           <Contact />
         </main>
         <footer
-          className="py-8 px-4 text-center font-medium transition-colors"
-          style={{
-            borderTop: isDark ? '1px solid rgba(255,255,255,0.1)' : '1px solid rgba(15,23,42,0.1)',
-            color: isDark ? 'rgba(255,255,255,0.6)' : 'rgba(15,23,42,0.6)'
-          }}
+          className="border-t border-white/[0.06] px-6 py-8 text-center text-sm font-medium text-slate-500"
         >
           <p>Made with 🫶🏻 by Chirag Parashar</p>
         </footer>

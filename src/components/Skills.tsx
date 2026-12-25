@@ -2,28 +2,23 @@ import { skills } from '@/data/portfolio'
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-24 px-4 relative">
-      <div className="absolute inset-0 -z-10">
-        <div className="absolute bottom-0 left-20 w-96 h-96 bg-blue-500/5 rounded-full filter blur-3xl opacity-20" />
-      </div>
+    <section id="skills" className="px-6 py-28">
+      <div className="mx-auto max-w-7xl">
+        <p className="mb-3 text-xs font-bold uppercase tracking-[0.24em] text-sky-300">Capabilities</p>
+        <h2 className="mb-14 text-4xl font-black tracking-tight sm:text-5xl">Technical Skills</h2>
 
-      <div className="max-w-4xl mx-auto">
-        <h2 className="text-4xl md:text-5xl font-black text-slate-900 dark:text-white text-center mb-16">
-          Technical Skills
-        </h2>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid gap-4 md:grid-cols-2">
           {skills.map((skill, idx) => (
             <div
               key={skill.id}
-              className="p-6 rounded-2xl bg-white border border-slate-100 shadow-[0_12px_35px_rgba(15,23,42,0.05)] hover:-translate-y-2 hover:border-accent/20 transition-all duration-300 transform group dark:bg-white/[0.06] dark:border-white/10"
+              className="rounded-2xl border border-white/[0.08] bg-[#0d1322] p-7 transition-all hover:-translate-y-1 hover:border-sky-300/20"
             >
-              <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-6 group-hover:text-accent transition-colors">{skill.category}</h3>
+              <h3 className="mb-6 text-lg font-bold text-white">{skill.category}</h3>
               <div className="flex flex-wrap gap-3">
                 {skill.items.map((item) => (
                   <span
                     key={item}
-                    className="px-4 py-2 bg-slate-50 text-slate-600 rounded-full text-sm font-medium border border-slate-100 hover:border-accent/40 hover:bg-accent/10 hover:text-accent hover:scale-105 transition-all duration-200 transform dark:bg-white/[0.06] dark:text-white/70 dark:border-white/10"
+                    className="rounded-md border border-white/[0.08] bg-white/[0.03] px-3 py-2 text-sm font-medium text-slate-300 transition-all hover:border-sky-300/30 hover:bg-sky-300/[0.08] hover:text-sky-200"
                   >
                     {item}
                   </span>

@@ -2,39 +2,38 @@ import { projects } from '@/data/portfolio'
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-24 px-4 relative">
-      <div className="absolute inset-0 -z-10">
-        <div className="absolute top-0 right-20 w-96 h-96 bg-accent/5 rounded-full filter blur-3xl opacity-20" />
-      </div>
+    <section id="projects" className="relative px-6 py-28">
+      <div className="mx-auto max-w-7xl">
+        <div className="mb-14 flex items-end justify-between border-b border-white/[0.08] pb-6">
+          <div>
+            <p className="mb-3 text-xs font-bold uppercase tracking-[0.24em] text-sky-300">Selected work</p>
+            <h2 className="text-4xl font-black tracking-tight sm:text-5xl">Featured Projects</h2>
+          </div>
+          <span className="hidden text-sm text-slate-500 sm:block">0{projects.length} projects</span>
+        </div>
 
-      <div className="max-w-4xl mx-auto">
-        <h2 className="text-4xl md:text-5xl font-black text-slate-900 dark:text-white text-center mb-16">
-          Featured Projects
-        </h2>
-
-        <div className="space-y-6">
+        <div className="grid gap-5 lg:grid-cols-2">
           {projects.map((project, idx) => (
             <div
               key={project.id}
-              className="p-8 rounded-2xl bg-white border border-slate-100 shadow-[0_12px_35px_rgba(15,23,42,0.05)] hover:-translate-y-2 hover:border-accent/20 hover:shadow-[0_18px_45px_rgba(255,107,53,0.10)] transition-all duration-300 transform group overflow-hidden relative dark:bg-white/[0.06] dark:border-white/10"
+              className="group relative min-h-[280px] overflow-hidden rounded-2xl border border-white/[0.08] bg-[#0d1322] p-8 transition-all duration-300 hover:-translate-y-1 hover:border-sky-300/25 hover:shadow-[0_24px_70px_rgba(2,132,199,0.08)]"
             >
-              <div className="absolute inset-0 bg-gradient-to-r from-accent/0 via-accent/5 to-accent/0 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-              <div className="relative">
+              <div className="absolute -right-20 -top-20 h-48 w-48 rounded-full bg-sky-300/[0.04] blur-2xl transition-all group-hover:bg-sky-300/[0.10]" />
+              <div className="relative flex h-full flex-col">
+                <span className="mb-8 text-xs font-bold text-slate-600">0{idx + 1}</span>
                 {project.featured && (
-                  <span className="inline-block px-4 py-1 mb-4 text-xs font-bold bg-gradient-to-r from-accent to-orange-500 text-white rounded-full uppercase tracking-wider animate-pulse">
-                    ⭐ Featured
-                  </span>
+                  <span className="mb-4 w-fit rounded-full border border-sky-300/20 bg-sky-300/[0.06] px-3 py-1 text-[10px] font-bold uppercase tracking-[0.16em] text-sky-300">Featured</span>
                 )}
 
-                <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-3 group-hover:text-accent group-hover:translate-x-1 transition-all duration-300">
+                <h3 className="mb-3 text-2xl font-bold text-white transition-colors group-hover:text-sky-300">
                   {project.title}
                 </h3>
 
-                <p className="text-accent/80 font-semibold mb-4 group-hover:text-accent transition-colors">
+                <p className="mb-4 text-xs font-bold uppercase tracking-[0.12em] text-sky-300/70">
                   {project.tech.join(' • ')}
                 </p>
 
-                <p className="text-slate-500 dark:text-white/70 mb-6 leading-relaxed">
+                <p className="mb-8 leading-7 text-slate-400">
                   {project.description}
                 </p>
 
@@ -42,7 +41,7 @@ export default function Projects() {
                   href={project.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-block px-6 py-2 bg-gradient-to-r from-accent to-orange-500 text-white font-bold rounded-lg hover:shadow-lg hover:shadow-accent/50 hover:scale-110 transition-all transform"
+                  className="mt-auto w-fit text-sm font-bold text-white transition-colors hover:text-sky-300"
                 >
                   {project.linkText} →
                 </a>

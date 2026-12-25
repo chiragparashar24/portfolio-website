@@ -3,17 +3,30 @@ interface NavbarProps {
   isDark: boolean
 }
 
+const navLinks = ['Home', 'Projects', 'Leadership', 'Skills', 'Contact']
+
 export default function Navbar({ onThemeToggle, isDark }: NavbarProps) {
   return (
-    <nav className="fixed top-0 z-50 w-full border-b border-slate-100/80 bg-white/90 backdrop-blur-xl dark:border-white/10 dark:bg-[#111827]/90">
-      <div className="max-w-7xl mx-auto px-6 h-16 flex justify-between items-center">
-        <a href="#home" className="font-black text-3xl leading-none text-accent hover:scale-105 transition-transform">
-          CP
+    <nav className="fixed top-0 z-50 w-full border-b border-white/[0.06] bg-[#090d18]/80 backdrop-blur-xl">
+      <div className="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+        <a href="#home" className="font-black text-xl tracking-tight text-white">
+          <span className="text-[#7dd3fc]">C</span>hirag<span className="text-[#7dd3fc]">.</span>
         </a>
+        <div className="hidden md:flex items-center gap-8">
+          {navLinks.map((link) => (
+            <a
+              key={link}
+              href={`#${link.toLowerCase()}`}
+              className="text-sm font-medium text-slate-400 transition-colors hover:text-white"
+            >
+              {link}
+            </a>
+          ))}
+        </div>
         <button
           type="button"
           onClick={onThemeToggle}
-          className="h-10 w-10 grid place-items-center rounded-full bg-slate-50 text-xl border border-slate-100 hover:border-accent/30 hover:bg-white shadow-sm transition-all dark:bg-white/10 dark:border-white/10"
+          className="h-10 w-10 grid place-items-center rounded-full border border-white/10 bg-white/[0.04] text-lg shadow-sm transition-all hover:border-sky-300/30 hover:bg-sky-300/[0.08]"
           aria-label="Toggle theme"
         >
           {isDark ? '☀️' : '🌙'}
