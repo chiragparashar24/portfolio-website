@@ -58,9 +58,9 @@ export default function Contact() {
     <section id="contact" className="border-t border-white/[0.06] px-6 py-28">
       <div className="mx-auto max-w-7xl">
         <div className="mb-14 max-w-2xl">
-          <p className="mb-3 text-xs font-bold uppercase tracking-[0.24em] text-sky-300">Let's connect</p>
+          <p className="section-kicker mb-3 text-xs font-bold uppercase tracking-[0.24em] text-sky-300">Let's connect</p>
           <h2 className="text-4xl font-black tracking-tight sm:text-5xl">Have an idea worth building?</h2>
-          <p className="mt-5 text-lg leading-8 text-slate-400">
+          <p className="contact-description mt-5 text-lg leading-8 text-slate-400">
             Whether you have a project, a collaboration, or a role in mind, I'd be glad to hear about it.
           </p>
         </div>
@@ -77,7 +77,7 @@ export default function Contact() {
                   placeholder="Your Name"
                   value={formData.name}
                   onChange={handleChange}
-                  className="w-full rounded-lg border border-white/[0.08] bg-[#0d1322] px-5 py-4 text-white placeholder-slate-500 outline-none transition-all focus:border-sky-300/50"
+                  className="contact-input w-full rounded-lg border border-white/[0.08] bg-[#0d1322] px-5 py-4 text-white placeholder-slate-500 outline-none transition-all focus:border-sky-300/50"
                 />
               </div>
 
@@ -88,7 +88,7 @@ export default function Contact() {
                   placeholder="Your Email"
                   value={formData.email}
                   onChange={handleChange}
-                  className="rounded-lg border border-white/[0.08] bg-[#0d1322] px-5 py-4 text-white placeholder-slate-500 outline-none transition-all focus:border-sky-300/50"
+                  className="contact-input rounded-lg border border-white/[0.08] bg-[#0d1322] px-5 py-4 text-white placeholder-slate-500 outline-none transition-all focus:border-sky-300/50"
                 />
                 <input
                   type="tel"
@@ -96,7 +96,7 @@ export default function Contact() {
                   placeholder="Phone (Optional)"
                   value={formData.phone}
                   onChange={handleChange}
-                  className="rounded-lg border border-white/[0.08] bg-[#0d1322] px-5 py-4 text-white placeholder-slate-500 outline-none transition-all focus:border-sky-300/50"
+                  className="contact-input rounded-lg border border-white/[0.08] bg-[#0d1322] px-5 py-4 text-white placeholder-slate-500 outline-none transition-all focus:border-sky-300/50"
                 />
               </div>
 
@@ -107,7 +107,7 @@ export default function Contact() {
                   value={formData.message}
                   onChange={handleChange}
                   rows={5}
-                  className="w-full resize-none rounded-lg border border-white/[0.08] bg-[#0d1322] px-5 py-4 text-white placeholder-slate-500 outline-none transition-all focus:border-sky-300/50"
+                  className="contact-input w-full resize-none rounded-lg border border-white/[0.08] bg-[#0d1322] px-5 py-4 text-white placeholder-slate-500 outline-none transition-all focus:border-sky-300/50"
                 />
               </div>
 
@@ -141,7 +141,7 @@ export default function Contact() {
                 href={link.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-lg border border-white/[0.08] bg-[#0d1322] px-5 py-4 text-center font-bold text-slate-300 transition-all hover:-translate-y-1 hover:border-sky-300/30 hover:text-sky-200"
+                className="social-card rounded-lg border border-white/[0.08] bg-[#0d1322] px-5 py-4 text-center font-bold text-slate-300 transition-all hover:-translate-y-1 hover:border-sky-300/30 hover:text-sky-200"
               >
                 {link.icon} <br /> {link.name}
               </a>

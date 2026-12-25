@@ -21,6 +21,7 @@ export default function App() {
     } else {
       document.documentElement.classList.remove('dark')
     }
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light'
   }
 
   const handleThemeToggle = () => {
@@ -31,22 +32,18 @@ export default function App() {
   }
 
   return (
-    <div className={isDark ? 'dark' : ''}>
-      <div className="min-h-screen overflow-hidden bg-[#090d18] text-white transition-colors duration-300 dark:bg-[#090d18] dark:text-white">
-        <Navbar onThemeToggle={handleThemeToggle} isDark={isDark} />
-        <main className="pt-16">
-          <Hero />
-          <Projects />
-          <Experience />
-          <Skills />
-          <Contact />
-        </main>
-        <footer
-          className="border-t border-white/[0.06] px-6 py-8 text-center text-sm font-medium text-slate-500"
-        >
-          <p>Made with 🫶🏻 by Chirag Parashar</p>
-        </footer>
-      </div>
+    <div className="app-shell min-h-screen overflow-hidden bg-[#090d18] text-white transition-colors duration-300">
+      <Navbar onThemeToggle={handleThemeToggle} isDark={isDark} />
+      <main className="pt-16">
+        <Hero />
+        <Projects />
+        <Experience />
+        <Skills />
+        <Contact />
+      </main>
+      <footer className="site-footer border-t border-white/[0.06] px-6 py-8 text-center text-sm font-medium text-slate-500">
+        <p>Made with 🫶🏻 by Chirag Parashar</p>
+      </footer>
     </div>
   )
 }
