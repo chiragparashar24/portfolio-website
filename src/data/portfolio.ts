@@ -7,13 +7,23 @@ import type {
 } from '@/types'
 
 export const metrics: Metric[] = [
-  { value: '8.71', label: 'CGPA' },
-  { value: '4', label: 'Live Projects' },
-  { value: '3+', label: 'Years Coding' },
+  { value: '8.69', label: 'CGPA Till 5th Sem' },
+  { value: '5', label: 'Live Projects' },
+  { value: 'AI/ML', label: 'Core Focus' },
   { value: '5', label: 'Skill Categories' },
 ]
 
 export const projects: Project[] = [
+  {
+    id: 'agrismart-ai',
+    title: 'AgriSmart AI',
+    description:
+      'AI/ML-based crop recommendation system that analyzes soil and climate conditions to suggest suitable crops. Built for data-driven agricultural decision support.',
+    tech: ['Python', 'Machine Learning', 'Crop Analytics', 'AI'],
+    link: 'https://github.com/chiragparashar24/AgriSmart-AI',
+    linkText: 'View on GitHub',
+    featured: true,
+  },
   {
     id: 'translation-app',
     title: 'Multi-Language Translation Web App',
@@ -116,6 +126,12 @@ export const skills: Skill[] = [
     id: 'ai-ml',
     category: 'AI & Machine Learning',
     items: [
+      'NumPy',
+      'Pandas',
+      'Matplotlib',
+      'Seaborn',
+      'Plotly',
+      'scikit-learn',
       'Deep Learning',
       'Neural Networks',
       'ML Pipelines',

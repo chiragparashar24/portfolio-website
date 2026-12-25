@@ -2,7 +2,7 @@ import { projects } from '@/data/portfolio'
 
 export default function Projects() {
   return (
-    <section id="projects" className="relative px-6 py-28">
+    <section id="projects" className="relative scroll-mt-24 px-6 py-28">
       <div className="mx-auto max-w-7xl">
         <div className="mb-14 flex items-end justify-between border-b border-white/[0.08] pb-6">
           <div>
@@ -26,7 +26,14 @@ export default function Projects() {
                 )}
 
                 <h3 className="mb-3 text-2xl font-bold text-white transition-colors group-hover:text-sky-300">
-                  {project.title}
+                  <a
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline-offset-4 hover:underline"
+                  >
+                    {project.title}
+                  </a>
                 </h3>
 
                 <p className="mb-4 text-xs font-bold uppercase tracking-[0.12em] text-sky-300/70">

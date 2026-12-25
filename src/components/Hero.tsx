@@ -22,7 +22,7 @@ export default function Hero() {
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-cyan-300 to-indigo-400">Parashar</span>
           </h1>
           <p className="mt-7 max-w-xl text-lg leading-8 text-slate-400 sm:text-xl">
-            AI/ML developer and full-stack engineer building intelligent, reliable digital products.
+            Python Developer working across AI/ML, Data Science, and Full-Stack Development.
           </p>
         </div>
 
@@ -46,8 +46,16 @@ export default function Hero() {
             View My Work
           </a>
           <a
-            href="/portfolio-website/resume.pdf"
-            download
+            href="./resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-lg border border-sky-300/25 bg-sky-300/[0.06] px-7 py-4 text-sm font-bold text-sky-200 transition-all hover:-translate-y-1 hover:border-sky-300/50 hover:bg-sky-300/10"
+          >
+            View Resume
+          </a>
+          <a
+            href="./resume.pdf"
+            download="Chirag-Parashar-Resume.pdf"
             className="rounded-lg border border-white/10 px-7 py-4 text-sm font-bold text-white transition-all hover:-translate-y-1 hover:border-sky-300/40 hover:bg-white/[0.04]"
           >
             Download Resume
