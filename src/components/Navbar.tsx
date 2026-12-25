@@ -3,39 +3,21 @@ interface NavbarProps {
   isDark: boolean
 }
 
-const navLinks = ['Home', 'Projects', 'Leadership', 'Skills', 'Contact']
-
 export default function Navbar({ onThemeToggle, isDark }: NavbarProps) {
   return (
-    <nav className="fixed top-0 w-full z-50 backdrop-blur-xl border-b border-white/10">
-      <div className="bg-gradient-to-b from-white/5 to-white/0 dark:from-white/5 dark:to-transparent">
-        <div className="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
-          <a href="#home" className="font-black text-2xl text-accent hover:scale-110 transition-transform">
-            CP
-          </a>
-
-          <div className="hidden md:flex gap-8">
-            {navLinks.map((link) => (
-              <a
-                key={link}
-                href={`#${link.toLowerCase()}`}
-                className="font-medium text-white/80 hover:text-white transition-colors relative group"
-              >
-                {link}
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-accent to-transparent group-hover:w-full transition-all duration-300" />
-              </a>
-            ))}
-          </div>
-
-          <button
-            type="button"
-            onClick={onThemeToggle}
-            className="p-2 rounded-xl bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/10 hover:border-white/20 transition-all"
-            aria-label="Toggle theme"
-          >
-            {isDark ? '☀️' : '🌙'}
-          </button>
-        </div>
+    <nav className="fixed top-0 z-50 w-full border-b border-slate-100/80 bg-white/90 backdrop-blur-xl dark:border-white/10 dark:bg-[#111827]/90">
+      <div className="max-w-7xl mx-auto px-6 h-16 flex justify-between items-center">
+        <a href="#home" className="font-black text-3xl leading-none text-accent hover:scale-105 transition-transform">
+          CP
+        </a>
+        <button
+          type="button"
+          onClick={onThemeToggle}
+          className="h-10 w-10 grid place-items-center rounded-full bg-slate-50 text-xl border border-slate-100 hover:border-accent/30 hover:bg-white shadow-sm transition-all dark:bg-white/10 dark:border-white/10"
+          aria-label="Toggle theme"
+        >
+          {isDark ? '☀️' : '🌙'}
+        </button>
       </div>
     </nav>
   )

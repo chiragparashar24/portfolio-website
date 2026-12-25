@@ -1,71 +1,29 @@
 import { metrics } from '@/data/portfolio'
-import { useState, useEffect } from 'react'
 
-interface HeroProps {
-  onThemeToggle: () => void
-  isDark: boolean
-}
-
-const floatingRoles = [
-  'AI/ML Engineer',
-  'Python Developer',
-  'Full-Stack Developer',
-  'Deep Learning Expert',
-  'Web Developer',
-  'Tech Leader',
-]
-
-export default function Hero({ onThemeToggle, isDark }: HeroProps) {
-  const [currentRole, setCurrentRole] = useState(0)
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentRole((prev) => (prev + 1) % floatingRoles.length)
-    }, 3000)
-    return () => clearInterval(interval)
-  }, [])
-
+export default function Hero() {
   return (
-    <section id="home" className="min-h-screen flex items-center justify-center py-20 px-4 relative overflow-hidden">
-      <div className="absolute inset-0 -z-10">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-accent/20 rounded-full filter blur-3xl opacity-20" />
-        <div className="absolute bottom-20 right-10 w-72 h-72 bg-blue-500/10 rounded-full filter blur-3xl opacity-10" />
-      </div>
+    <section id="home" className="min-h-[calc(100vh-4rem)] flex items-center justify-center py-16 px-4 relative overflow-hidden">
+      <div className="absolute top-16 left-1/2 -translate-x-1/2 w-[980px] h-[500px] rounded-full bg-white/40 blur-3xl dark:bg-white/[0.02]" />
 
-      <div className="max-w-4xl w-full text-center">
-        <div className="mb-8 inline-block">
-          <span className="px-6 py-3 rounded-full text-sm font-bold bg-white/10 text-white backdrop-blur-xl border border-white/20 hover:border-white/40 hover:bg-white/15 transition-all">
-            🚀 {floatingRoles[currentRole]}
-          </span>
-        </div>
+      <div className="max-w-5xl w-full text-center relative">
+        <div className="mb-8 text-2xl" aria-hidden="true">🚀</div>
 
-        <h1
-          className="text-4xl md:text-6xl font-black text-white mb-6 leading-tight"
-        >
-          Chirag Parashar
-        </h1>
-
-        <p
-          className="text-xl md:text-2xl font-bold text-accent mb-4"
-        >
+        <p className="text-3xl md:text-4xl font-extrabold text-accent mb-5">
           Building AI & Full-Stack Solutions
         </p>
 
-        <p
-          className="text-white/70 text-base md:text-lg max-w-2xl mx-auto mb-12"
-        >
-          AI/ML Developer | Full-Stack Engineer | Tech Leader | Building scalable systems with Python, JavaScript & Deep Learning
+        <p className="text-slate-500 dark:text-white/60 text-base md:text-lg max-w-2xl mx-auto mb-12">
+          AI/ML Developer | Full-Stack Engineer | Tech Leader
         </p>
 
-        {/* Metrics Grid */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 my-16">
-          {metrics.map((metric, idx) => (
+          {metrics.map((metric) => (
             <div
               key={metric.label}
-              className="p-6 rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 hover:border-white/30 hover:bg-white/10 hover:-translate-y-4 hover:shadow-2xl transition-all duration-300 group cursor-pointer"
+              className="py-8 px-4 rounded-2xl bg-white/80 backdrop-blur-xl border border-white shadow-[0_12px_35px_rgba(15,23,42,0.05)] hover:-translate-y-2 hover:shadow-[0_18px_45px_rgba(255,107,53,0.12)] transition-all duration-300 group dark:bg-white/[0.06] dark:border-white/10"
             >
               <div className="text-3xl md:text-4xl font-black text-accent mb-2 group-hover:scale-125 transition-transform duration-300">{metric.value}</div>
-              <div className="text-xs md:text-sm font-semibold text-white/60 uppercase tracking-wider">{metric.label}</div>
+              <div className="text-xs md:text-sm font-semibold text-slate-400 uppercase tracking-wider">{metric.label}</div>
             </div>
           ))}
         </div>
@@ -83,7 +41,7 @@ export default function Hero({ onThemeToggle, isDark }: HeroProps) {
           <a
             href="/portfolio-website/resume.pdf"
             download
-            className="px-8 py-4 bg-white/10 text-white font-bold rounded-xl border border-white/20 hover:bg-white/20 hover:border-white/40 hover:scale-105 transition-all transform backdrop-blur-sm"
+            className="px-8 py-4 bg-white text-slate-700 font-bold rounded-xl border border-slate-100 shadow-sm hover:border-accent/30 hover:scale-105 transition-all transform dark:bg-white/10 dark:text-white dark:border-white/10"
           >
             Download Resume
           </a>

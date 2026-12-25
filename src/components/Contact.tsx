@@ -61,11 +61,11 @@ export default function Contact() {
       </div>
 
       <div className="max-w-6xl mx-auto">
-        <h2 className="text-4xl md:text-5xl font-black text-white mb-6 text-center">
+        <h2 className="text-4xl md:text-5xl font-black text-slate-900 dark:text-white mb-6 text-center">
           Get In Touch
         </h2>
 
-        <p className="text-white/70 text-lg md:text-xl max-w-2xl mx-auto mb-12 text-center">
+        <p className="text-slate-500 dark:text-white/70 text-lg md:text-xl max-w-2xl mx-auto mb-12 text-center">
           Whether you have a project idea, a collaboration opportunity, or just want to chat about tech, I'm always eager to connect and explore possibilities.
         </p>
 
@@ -81,7 +81,7 @@ export default function Contact() {
                   placeholder="Your Name"
                   value={formData.name}
                   onChange={handleChange}
-                  className="w-full px-6 py-4 rounded-xl bg-white/10 backdrop-blur-xl border border-white/20 focus:border-accent focus:bg-white/15 text-white placeholder-white/50 font-medium transition-all outline-none"
+                  className="w-full px-6 py-4 rounded-xl bg-white border border-slate-100 focus:border-accent text-slate-900 placeholder-slate-400 font-medium transition-all outline-none dark:bg-white/[0.06] dark:border-white/10 dark:text-white dark:placeholder-white/40"
                 />
               </div>
 
@@ -92,7 +92,7 @@ export default function Contact() {
                   placeholder="Your Email"
                   value={formData.email}
                   onChange={handleChange}
-                  className="px-6 py-4 rounded-xl bg-white/10 backdrop-blur-xl border border-white/20 focus:border-accent focus:bg-white/15 text-white placeholder-white/50 font-medium transition-all outline-none"
+                  className="px-6 py-4 rounded-xl bg-white border border-slate-100 focus:border-accent text-slate-900 placeholder-slate-400 font-medium transition-all outline-none dark:bg-white/[0.06] dark:border-white/10 dark:text-white dark:placeholder-white/40"
                 />
                 <input
                   type="tel"
@@ -100,7 +100,7 @@ export default function Contact() {
                   placeholder="Phone (Optional)"
                   value={formData.phone}
                   onChange={handleChange}
-                  className="px-6 py-4 rounded-xl bg-white/10 backdrop-blur-xl border border-white/20 focus:border-accent focus:bg-white/15 text-white placeholder-white/50 font-medium transition-all outline-none"
+                  className="px-6 py-4 rounded-xl bg-white border border-slate-100 focus:border-accent text-slate-900 placeholder-slate-400 font-medium transition-all outline-none dark:bg-white/[0.06] dark:border-white/10 dark:text-white dark:placeholder-white/40"
                 />
               </div>
 
@@ -111,7 +111,7 @@ export default function Contact() {
                   value={formData.message}
                   onChange={handleChange}
                   rows={5}
-                  className="w-full px-6 py-4 rounded-xl bg-white/10 backdrop-blur-xl border border-white/20 focus:border-accent focus:bg-white/15 text-white placeholder-white/50 font-medium transition-all outline-none resize-none"
+                  className="w-full px-6 py-4 rounded-xl bg-white border border-slate-100 focus:border-accent text-slate-900 placeholder-slate-400 font-medium transition-all outline-none resize-none dark:bg-white/[0.06] dark:border-white/10 dark:text-white dark:placeholder-white/40"
                 />
               </div>
 
@@ -145,7 +145,7 @@ export default function Contact() {
                 href={link.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-6 py-4 bg-white/10 hover:bg-white/20 text-white font-bold rounded-xl border border-white/20 hover:border-white/40 hover:scale-105 transition-all transform backdrop-blur-sm text-center"
+                className="px-6 py-4 bg-white hover:bg-accent/5 text-slate-700 font-bold rounded-xl border border-slate-100 shadow-sm hover:border-accent/30 hover:scale-105 transition-all transform text-center dark:bg-white/[0.06] dark:text-white dark:border-white/10"
               >
                 {link.icon} <br /> {link.name}
               </a>

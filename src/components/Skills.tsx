@@ -8,7 +8,7 @@ export default function Skills() {
       </div>
 
       <div className="max-w-4xl mx-auto">
-        <h2 className=" text-4xl md:text-5xl font-black text-white text-center mb-20">
+        <h2 className="text-4xl md:text-5xl font-black text-slate-900 dark:text-white text-center mb-16">
           Technical Skills
         </h2>
 
@@ -16,14 +16,14 @@ export default function Skills() {
           {skills.map((skill, idx) => (
             <div
               key={skill.id}
-              className=" p-6 rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 hover:border-white/30 hover:bg-white/10 hover:-translate-y-4 hover:shadow-2xl transition-all duration-300 transform group"
+              className="p-6 rounded-2xl bg-white border border-slate-100 shadow-[0_12px_35px_rgba(15,23,42,0.05)] hover:-translate-y-2 hover:border-accent/20 transition-all duration-300 transform group dark:bg-white/[0.06] dark:border-white/10"
             >
-              <h3 className="text-lg font-bold text-white mb-6 group-hover:text-accent transition-colors">{skill.category}</h3>
+              <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-6 group-hover:text-accent transition-colors">{skill.category}</h3>
               <div className="flex flex-wrap gap-3">
                 {skill.items.map((item) => (
                   <span
                     key={item}
-                    className="px-4 py-2 bg-white/5 text-white/80 rounded-full text-sm font-medium border border-white/10 hover:border-accent hover:bg-accent/20 hover:text-accent hover:scale-110 transition-all duration-200 transform"
+                    className="px-4 py-2 bg-slate-50 text-slate-600 rounded-full text-sm font-medium border border-slate-100 hover:border-accent/40 hover:bg-accent/10 hover:text-accent hover:scale-105 transition-all duration-200 transform dark:bg-white/[0.06] dark:text-white/70 dark:border-white/10"
                   >
                     {item}
                   </span>

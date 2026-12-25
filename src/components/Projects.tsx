@@ -8,7 +8,7 @@ export default function Projects() {
       </div>
 
       <div className="max-w-4xl mx-auto">
-        <h2 className=" text-4xl md:text-5xl font-black text-white text-center mb-20">
+        <h2 className="text-4xl md:text-5xl font-black text-slate-900 dark:text-white text-center mb-16">
           Featured Projects
         </h2>
 
@@ -16,7 +16,7 @@ export default function Projects() {
           {projects.map((project, idx) => (
             <div
               key={project.id}
-              className=" p-8 rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 hover:border-white/30 hover:bg-white/10 hover:-translate-y-4 hover:shadow-2xl transition-all duration-300 transform group overflow-hidden relative"
+              className="p-8 rounded-2xl bg-white border border-slate-100 shadow-[0_12px_35px_rgba(15,23,42,0.05)] hover:-translate-y-2 hover:border-accent/20 hover:shadow-[0_18px_45px_rgba(255,107,53,0.10)] transition-all duration-300 transform group overflow-hidden relative dark:bg-white/[0.06] dark:border-white/10"
             >
               <div className="absolute inset-0 bg-gradient-to-r from-accent/0 via-accent/5 to-accent/0 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
               <div className="relative">
@@ -26,7 +26,7 @@ export default function Projects() {
                   </span>
                 )}
 
-                <h3 className="text-2xl font-bold text-white mb-3 group-hover:text-accent group-hover:translate-x-1 transition-all duration-300">
+                <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-3 group-hover:text-accent group-hover:translate-x-1 transition-all duration-300">
                   {project.title}
                 </h3>
 
@@ -34,7 +34,7 @@ export default function Projects() {
                   {project.tech.join(' • ')}
                 </p>
 
-                <p className="text-white/70 mb-6 leading-relaxed group-hover:text-white/80 transition-colors">
+                <p className="text-slate-500 dark:text-white/70 mb-6 leading-relaxed">
                   {project.description}
                 </p>
 
